@@ -28,7 +28,7 @@ pip install requests colorama tabulate beautifulsoup4
 Once the dependencies are installed, you can run the program with:
 
 ```bash
-python unimus.py
+python main.py
 ```
 
 ---
