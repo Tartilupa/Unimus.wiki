@@ -130,7 +130,7 @@ Once you launch the program with `python unimus.py`, you can interact with it vi
 **Example Workflow:**
 1. Start the program:
    ```bash
-   python unimus.py
+   python main.py
    ```
 
 2. Choose a package (e.g., FTP brute-force):
